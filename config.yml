@@ -235,7 +235,6 @@ homebrew_cask_apps:
   - simplenote
   - telegram
   - readdle-spark
-  - notion-mail
 
   # Media & Graphics
   - gimp
