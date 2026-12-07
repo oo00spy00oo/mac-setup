@@ -193,7 +193,8 @@ homebrew_cask_apps:
   - freelens
 
   # Utility Software
-  - another-redis-desktop-manager
+  - dbx
+  - kiri
   - evkey
   - free-download-manager
   - handbrake
